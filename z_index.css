@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+  padding: 0;
+}
+
+.navbar {
+    list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgb(84, 153, 213)
+}
+
+.navbar a {
+    float: left;
+    display: block;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  background-color: rgb(84, 153, 213);
+}
+
+.navbar a:hover {
+    background-color: rgb(67, 67, 94);
+}
+
+.welcome {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.akun-form {
+    
+}
+
+.akun-form input {
+    border-radius: 10px;
+    border-color: rgb(84, 153, 213);
+    border-style: solid;
+    border-width: 5px;
+    text-align: center;
+}
+
+.akun-form select {
+    border-radius: 10px;
+    width: 130px;
+}
+
+.akun-form a {
+    text-decoration: none;
+    color: black;
+}
